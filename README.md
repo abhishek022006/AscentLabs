@@ -30,7 +30,7 @@ There was an error while pushing InternshipTask2 to the GitHub repository. Due t
 This final `Main.java` file is indeed the implementation of **Internship Task 2 – Text Toolkit**.
 
 Location:
-`InternshipTask2/TextToolkit/src/Main.java`
+`Main.java` 
 
 ### Task 3 – Campus Club Manager
 - Developed a Campus Club Management System.
