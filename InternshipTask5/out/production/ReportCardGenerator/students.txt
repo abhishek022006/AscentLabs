@@ -1,0 +1,6 @@
+Rahul,85
+Aman,72
+Priya,95
+Rohit,45
+Sneha,33
+Karan,60

@@ -1,0 +1,13 @@
+========== STUDENT REPORT CARD ==========
+
+Student Name         Marks        Percentage   Grade     
+----------------------------------------------------
+Rahul                85.00        85.00        A         
+Aman                 72.00        72.00        B         
+Priya                95.00        95.00        A+        
+Rohit                45.00        45.00        D         
+Sneha                33.00        33.00        F         
+Karan                60.00        60.00        C         
+
+Total valid students: 6
+Invalid records: 0
